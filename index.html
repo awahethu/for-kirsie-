@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Kirsten ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.card {
+  background: rgba(255,255,255,0.95);
+  padding: 40px 30px;
+  border-radius: 25px;
+  max-width: 460px;
+  text-align: center;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.35);
+  animation: fadeUp 1.6s ease;
+}
+
+h1 {
+  color: #e63946;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 14px 0;
+  color: #333;
+}
+
+.sad {
+  font-size: 30px;
+  animation: pulse 1.5s infinite;
+}
+
+.heart {
+  font-size: 42px;
+  animation: beat 1.3s infinite;
+}
+
+.buttons {
+  margin-top: 25px;
+}
+
+button {
+  padding: 14px 24px;
+  margin: 8px;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.yes {
+  background: #e63946;
+  color: white;
+}
+
+.wait {
+  background: #f1f1f1;
+}
+
+button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.floating span {
+  position: absolute;
+  font-size: 22px;
+  animation: floatUp 7s infinite;
+  opacity: 0.7;
+}
+
+@keyframes floatUp {
+  0% { bottom: -20px; opacity: 0; }
+  20% { opacity: 1; }
+  100% { bottom: 110%; opacity: 0; }
+}
+
+@keyframes beat {
+  0%,100% { transform: scale(1); }
+  50% { transform: scale(1.25); }
+}
+
+@keyframes pulse {
+  0%,100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Background music -->
+<audio autoplay loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+<div class="floating">
+  <span style="left:5%;">💔</span>
+  <span style="left:15%;">🥺</span>
+  <span style="left:30%;">❤️</span>
+  <span style="left:45%;">🌹</span>
+  <span style="left:60%;">💖</span>
+  <span style="left:75%;">❤️‍🔥</span>
+  <span style="left:90%;">💘</span>
+</div>
+
+<div class="card">
+  <div class="heart">❤️‍🔥</div>
+  <h1>Kirsten</h1>
+
+  <div class="sad">🥺💔</div>
+
+  <p>
+    I’ve been carrying this sadness quietly…<br>
+    because hurting you hurt me too.
+  </p>
+
+  <p>
+    I’m truly sorry for my mistakes.<br>
+    You matter to me more than I ever showed.
+  </p>
+
+  <p>
+    I love you — not perfectly, but honestly ❤️
+  </p>
+
+  <p>
+    I don’t want anyone else.<br>
+    I want *you*.
+  </p>
+
+  <p><strong>
+    So I’m asking from my heart 💌<br>
+    Will you be my girlfriend…<br>
+    and my Valentine? 💘🌹
+  </strong></p>
+
+  <div class="buttons">
+    <button class="yes" onclick="yes()">Yes ❤️</button>
+    <button class="wait" onclick="wait()">I need time 🤍</button>
+  </div>
+</div>
+
+<script>
+function yes() {
+  alert("You just made my heart so happy ❤️🥺\nI promise to love you better.\nHappy Valentine’s, Kirsten 💘");
+}
+
+function wait() {
+  alert("I understand 🤍\nTake all the time you need.\nI’ll still be here, choosing you.");
+}
+</script>
+
+</body>
+</html>
